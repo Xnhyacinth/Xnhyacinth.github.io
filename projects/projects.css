@@ -1,0 +1,311 @@
+/* Projects hub */
+
+:root {
+  color-scheme: light dark;
+  --hub-bg: #f9f7f2;
+  --hub-surface: #ffffff;
+  --hub-ink: #2d3436;
+  --hub-muted: #4a5258;
+  --hub-accent: #2b6777;
+  --hub-accent2: #52ab98;
+  --hub-border: rgba(45, 52, 54, 0.1);
+  --hub-shadow: 0 4px 20px rgba(45, 52, 54, 0.05);
+  --hub-radius: 14px;
+  --hub-font-display: "Instrument Sans", "Noto Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --hub-font-body: "Noto Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+[data-theme="dark"] {
+  --hub-bg: #0c0e14;
+  --hub-surface: #181c28;
+  --hub-ink: #e8eaf0;
+  --hub-muted: #b4b9c7;
+  --hub-accent: #93c5fd;
+  --hub-accent2: #a5b4fc;
+  --hub-border: rgba(148, 163, 184, 0.18);
+  --hub-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body.hub-page {
+  margin: 0;
+  min-height: 100vh;
+  font-family: var(--hub-font-body);
+  color: var(--hub-ink);
+  background: var(--hub-bg);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+.hub-bg {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 90% 55% at 50% -15%, rgba(43, 103, 119, 0.1), transparent 55%),
+    radial-gradient(ellipse 70% 45% at 100% 30%, rgba(82, 171, 152, 0.07), transparent 50%);
+  z-index: 0;
+}
+
+.hub-wrap {
+  position: relative;
+  z-index: 1;
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 2.75rem 1.5rem 4rem;
+}
+
+.hub-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-bottom: 1.5rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--hub-accent);
+  text-decoration: none;
+  padding: 0.35rem 0.15rem;
+  border-radius: 8px;
+}
+
+.hub-back:hover {
+  color: var(--hub-accent2);
+}
+
+.hub-back:focus-visible {
+  outline: 2px solid var(--hub-accent);
+  outline-offset: 3px;
+}
+
+.hub-header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.hub-kicker {
+  display: inline-block;
+  font-family: var(--hub-font-display);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--hub-accent);
+  margin-bottom: 0.75rem;
+  padding: 0.3rem 0.8rem;
+  border-radius: 999px;
+  background: rgba(43, 103, 119, 0.08);
+  border: 1px solid rgba(43, 103, 119, 0.12);
+}
+
+.hub-title {
+  margin: 0 0 0.55rem;
+  font-family: var(--hub-font-display);
+  font-size: clamp(1.8rem, 4vw, 2.35rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.2;
+}
+
+.hub-sub {
+  margin: 0 auto;
+  max-width: 38rem;
+  font-size: 1.02rem;
+  color: var(--hub-muted);
+  line-height: 1.6;
+}
+
+.hub-group {
+  margin-bottom: 2.25rem;
+}
+
+.hub-group-title {
+  margin: 0 0 0.9rem;
+  font-family: var(--hub-font-display);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--hub-muted);
+}
+
+.hub-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+@media (min-width: 700px) {
+  .hub-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .hub-group--survey .hub-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (min-width: 980px) {
+  .hub-group--own .hub-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .hub-group--survey .hub-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hub-group--collaboration .hub-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 44rem;
+  }
+}
+
+.hub-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--hub-surface);
+  border: 1px solid var(--hub-border);
+  border-radius: var(--hub-radius);
+  padding: 1.35rem 1.4rem 1.2rem;
+  text-decoration: none;
+  color: inherit;
+  box-shadow: var(--hub-shadow);
+  border-top: 3px solid var(--hub-accent);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.hub-card:hover {
+  border-color: rgba(43, 103, 119, 0.22);
+  box-shadow: 0 8px 28px rgba(45, 52, 54, 0.08);
+}
+
+.hub-card:focus-visible {
+  outline: 2px solid var(--hub-accent);
+  outline-offset: 3px;
+}
+
+.hub-card-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  margin-bottom: 0.65rem;
+}
+
+.hub-card-badge {
+  font-family: var(--hub-font-display);
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.28rem 0.55rem;
+  border-radius: 7px;
+  background: rgba(43, 103, 119, 0.1);
+  color: var(--hub-accent);
+}
+
+.hub-card-stamp {
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--hub-muted);
+}
+
+.hub-card-title {
+  margin: 0 0 0.4rem;
+  font-family: var(--hub-font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.35;
+}
+
+.hub-card-lead {
+  margin: 0 0 0.45rem;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--hub-ink);
+  line-height: 1.4;
+}
+
+.hub-card-meta {
+  margin: 0 0 0.7rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--hub-accent);
+}
+
+.hub-card-desc {
+  margin: 0 0 1rem;
+  flex: 1;
+  font-size: 0.92rem;
+  color: var(--hub-muted);
+  line-height: 1.6;
+}
+
+.hub-card-cta {
+  font-family: var(--hub-font-display);
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--hub-accent);
+}
+
+.hub-footer {
+  margin-top: 2.75rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--hub-border);
+  text-align: center;
+  font-size: 0.84rem;
+  color: var(--hub-muted);
+}
+
+.hub-footer a {
+  color: var(--hub-accent);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.hub-footer a:hover {
+  color: var(--hub-accent);
+  background-color: rgba(43, 103, 119, 0.09);
+  border-radius: 3px;
+}
+
+[data-theme="dark"] .hub-footer a:hover {
+  background-color: rgba(147, 197, 253, 0.16);
+}
+
+[data-theme="dark"] .hub-bg {
+  background:
+    radial-gradient(ellipse 90% 55% at 50% -15%, rgba(99, 102, 241, 0.18), transparent 55%),
+    radial-gradient(ellipse 70% 45% at 100% 30%, rgba(56, 189, 248, 0.07), transparent 50%);
+}
+
+[data-theme="dark"] .hub-kicker {
+  background: rgba(147, 197, 253, 0.1);
+  border-color: rgba(147, 197, 253, 0.2);
+}
+
+[data-theme="dark"] .hub-card:hover {
+  border-color: rgba(147, 197, 253, 0.3);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.36);
+}
+
+[data-theme="dark"] .hub-card-badge {
+  background: rgba(147, 197, 253, 0.14);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

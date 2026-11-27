@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="description"
+    content="From Instance Training to Instruction Learning: Task Adapters Generation from Instructions — NeurIPS 2024">
+  <meta name="keywords" content="TAGI, NeurIPS 2024, Task Adapters, Instruction Learning, Hypernetwork">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>TAGI — NeurIPS 2024</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/icon/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/icon/apple-touch-icon.png">
+  <link rel="shortcut icon" href="/assets/icon/favicon.ico">
+  <meta name="apple-mobile-web-app-title" content="Huanxuan Liao">
+  <link rel="manifest" href="/assets/icon/site.webmanifest">
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro" rel="stylesheet">
+
+  <link rel="stylesheet" href="static/css/bulma.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1.9.4/css/academicons.min.css">
+  <link rel="stylesheet" href="static/css/index.css">
+  <link rel="stylesheet" href="../shared/project.css">
+</head>
+
+<body>
+  <div class="project-nav-container">
+    <label class="sr-only" for="project-jump">Jump to project</label>
+    <div class="project-select-shell">
+      <span class="project-select-icon" aria-hidden="true"><i class="fas fa-layer-group"></i></span>
+      <select id="project-jump" class="project-select" data-current="tagi" title="Navigate between projects">
+        <option value="" disabled>Navigate</option>
+        <optgroup label="Site">
+          <option value="/">Homepage</option>
+          <option value="/projects/">All projects</option>
+        </optgroup>
+        <optgroup label="Survey">
+          <option value="/projects/Awesome-LCLM/">Awesome-LCLM</option>
+        </optgroup>
+        <optgroup label="Projects">
+          <option value="/projects/ResAdapt/">ResAdapt</option>
+          <option value="/projects/IAG/">IAG</option>
+          <option value="/projects/TAGI/" selected>TAGI</option>
+          <option value="https://quantaalpha.com/Distill-Yourself/">Distill Yourself</option>
+        </optgroup>
+        <optgroup label="Collaborations">
+          <option value="https://trae1oung.github.io/DyPRAG/">DyPRAG</option>
+          <option value="https://wengsyx.github.io/LMTuner/">LMTuner</option>
+        </optgroup>
+      </select>
+    </div>
+  </div>
+
+  <div class="venue-ribbon venue-ribbon--neurips" role="status" aria-label="Publication venue">
+    <div class="venue-ribbon-inner">
+      <span class="venue-badge"><i class="fas fa-award" aria-hidden="true"></i> NeurIPS 2024</span>
+      <span class="venue-text">Advances in Neural Information Processing Systems · Vol. 37 · pp. 45552–45577</span>
+    </div>
+  </div>
+
+  <section class="hero">
+    <div class="hero-body">
+      <div class="container is-max-desktop">
+        <div class="columns is-centered">
+          <div class="column has-text-centered">
+            <h1 class="title is-2 publication-title reveal">
+              <span class="rainbow-text">From Instance Training to Instruction Learning</span>: Task Adapters Generation
+              from Instructions
+            </h1>
+            <div class="is-size-5 publication-authors reveal">
+              <span class="author-block">
+                <a href="https://xnhyacinth.github.io/" target="_self">Huanxuan Liao</a><sup>1,2</sup>,</span>
+              <span class="author-block">
+                <a href="https://nlpr.ia.ac.cn/cip/shizhuhe/" target="_self">Shizhu He</a><sup>&dagger;1,2</sup>,</span>
+              <span class="author-block">
+                <span>Yao Xu</span><sup>1,2</sup>,</span>
+              <span class="author-block">
+                <span>Yuanzhe Zhang</span><sup>1,2</sup>,</span>
+              <span class="author-block">
+                <span>Yanchao Hao</span><sup>4</sup>,</span>
+              <span class="author-block">
+                <span>Shengping Liu</span><sup>3</sup>,</span>
+              <span class="author-block">
+                <a href="https://nlpr.ia.ac.cn/cip/~liukang/index.html" target="_self">Kang Liu</a><sup>1,2</sup>,</span>
+              <span class="author-block">
+                <span>Jun Zhao</span><sup>1,2</sup></span>
+            </div>
+
+            <div class="is-size-5 publication-authors reveal">
+              <span class="author-block"><sup>1</sup>The Laboratory of Cognition and Decision Intelligence for Complex
+                Systems, Institute of Automation, Chinese Academy of Sciences, Beijing, China</span>
+              <span class="author-block"><sup>2</sup>School of Artificial Intelligence, University of Chinese Academy of
+                Sciences, Beijing, China</span>
+              <span class="author-block"><sup>3</sup>Unisound, Beijing, China</span>
+              <span class="author-block"><sup>4</sup>Platform and Content Group, Tencent, Beijing, China</span>
+            </div>
+
+            <div class="is-size-6 publication-authors reveal">
+              <span class="author-block"><sup>&dagger;</sup>Corresponding Author</span>
+            </div>
+
+            <div class="column has-text-centered reveal">
+              <div class="publication-links">
+                <span class="link-block">
+                  <a href="https://arxiv.org/abs/2406.12382" target="_self"
+                    class="external-link button is-normal is-rounded is-dark">
+                    <span class="icon"><i class="ai ai-arxiv"></i></span>
+                    <span>ArXiv</span>
+                  </a>
+                </span>
+                <span class="link-block">
+                  <a href="https://arxiv.org/pdf/2406.12382.pdf" target="_self"
+                    class="external-link button is-normal is-rounded is-dark">
+                    <span class="icon"><i class="fas fa-file-pdf"></i></span>
+                    <span>Paper</span>
+                  </a>
+                </span>
+                <span class="link-block">
+                  <a href="https://github.com/Xnhyacinth/TAGI" target="_self"
+                    class="external-link button is-normal is-rounded is-dark">
+                    <span class="icon"><i class="fab fa-github"></i></span>
+                    <span>Code</span>
+                  </a>
+                </span>
+              </div>
+              <p class="is-size-6" style="margin-top:0.85rem;">
+                <a href="mailto:liaohuanxuan2023@ia.ac.cn"><i class="fas fa-envelope" aria-hidden="true"></i>
+                  liaohuanxuan2023@ia.ac.cn</a>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section hero is-light abstract-section" id="abstract">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered has-text-centered">
+        <div class="column is-four-fifths">
+          <div class="abstract-card reveal">
+            <div class="section-header">
+              <span class="section-icon"><i class="fas fa-quote-left"></i></span>
+              <h2 class="title is-3">Abstract</h2>
+            </div>
+            <div class="content has-text-justified">
+              <p>
+                Large language models (LLMs) have acquired the ability to solve general tasks by utilizing instruction
+                finetuning (IFT). However, IFT still relies heavily on instance training of extensive task data, which
+                greatly limits the adaptability of LLMs to real-world scenarios where labeled task instances are scarce
+                and broader task generalization becomes paramount. Contrary to LLMs, humans acquire skills and complete
+                tasks not merely through repeated practice but also by understanding and following instructional
+                guidelines. This paper is dedicated to simulating human learning to address the shortcomings of instance
+                training, focusing on instruction learning to enhance cross-task generalization. Within this context, we
+                introduce Task Adapters Generation from Instructions (TAGI), which automatically constructs the
+                task-specific model in a parameter generation manner based on the given task instructions without
+                retraining for unseen tasks. Specifically, we utilize knowledge distillation to enhance the consistency
+                between TAGI developed through Learning with Instruction and task-specific models developed through
+                Training with Instance, by aligning the labels, output logits, and adapter parameters between them. TAGI
+                is endowed with cross-task generalization capabilities through a two-stage training process that includes
+                hypernetwork pretraining and finetuning. We evaluate TAGI on the Super-Natural Instructions and P3
+                datasets. The experimental results demonstrate that TAGI can match or even outperform traditional
+                meta-trained models and other hypernetwork models, while significantly reducing computational
+                requirements.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="overview">
+    <div class="container is-max-desktop">
+      <div class="section-header-center reveal">
+        <span class="section-tag">Overview</span>
+        <h2 class="title is-3"><span class="rainbow-text">TAGI</span> overview</h2>
+        <p class="section-subtitle">Training with instance vs. learning with instruction</p>
+      </div>
+      <div class="content has-text-justified reveal">
+        <p>
+          Comparison of typical Training with Instance and the proposed Learning with Instruction: the former involves
+          training the model at the instance level with parameter updates, while the latter generates a task-specific
+          adapter at the task level with parameter generation.
+        </p>
+        <div class="figure-container">
+          <div class="figure-frame">
+            <img src="static/images/over.png" width="100%" alt="TAGI overview figure">
+          </div>
+          <div class="figure-caption">
+            <span class="caption-number">Figure 1</span>
+            <span class="caption-text">Overview of instance training vs. instruction-driven adapter generation.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="model" style="background: var(--bg-light);">
+    <div class="container is-max-desktop">
+      <div class="section-header-center reveal">
+        <span class="section-tag">Architecture</span>
+        <h2 class="title is-3"><span class="rainbow-text">TAGI</span> model</h2>
+        <p class="section-subtitle">Hypernetwork and task-specific model</p>
+      </div>
+      <div class="content has-text-justified reveal">
+        <p>
+          TAGI consists of two core components: a hypernetwork which receives task instructions and generates
+          parameter-efficient adapters, and a task-specific model which combines the vanilla LLM and the generated
+          adapters from the hypernetwork.
+        </p>
+        <div class="figure-container">
+          <div class="figure-frame">
+            <img src="static/images/model.png" width="100%" alt="TAGI model architecture">
+          </div>
+          <div class="figure-caption">
+            <span class="caption-number">Figure 2</span>
+            <span class="caption-text">Hypernetwork-generated adapters coupled with the base LLM.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="comparison">
+    <div class="container is-max-desktop">
+      <div class="section-header-center reveal">
+        <span class="section-tag">Comparison</span>
+        <h2 class="title is-3"><span class="rainbow-text">TAGI</span> comparison</h2>
+        <p class="section-subtitle">Characteristics of baseline methods vs. TAGI</p>
+      </div>
+      <div class="content has-text-justified reveal">
+        <p>We compare the characteristics of all comparison methods and the proposed TAGI.</p>
+        <div class="figure-container">
+          <div class="figure-frame">
+            <img src="static/images/com.png" width="100%" alt="Method comparison table figure">
+          </div>
+          <div class="figure-caption">
+            <span class="caption-number">Figure 3</span>
+            <span class="caption-text">Qualitative comparison of method families.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section results-section" id="evaluation">
+    <div class="container is-max-desktop">
+      <div class="section-header-center reveal">
+        <span class="section-tag">Experiments</span>
+        <h2 class="title is-3"><span class="rainbow-text">TAGI</span> evaluation</h2>
+        <p class="section-subtitle">Super-Natural Instructions (SNI) and P3</p>
+      </div>
+      <div class="content has-text-justified reveal">
+        <p>Results of our main experiment on the SNI dataset.</p>
+        <div class="figure-container">
+          <div class="figure-frame">
+            <img src="static/images/sni.png" width="100%" alt="SNI results">
+          </div>
+          <div class="figure-caption">
+            <span class="caption-number">Figure 4</span>
+            <span class="caption-text">Main results on Super-Natural Instructions.</span>
+          </div>
+        </div>
+
+        <p>Results of our main experiment on the P3 dataset.</p>
+        <div class="figure-container">
+          <div class="figure-frame">
+            <img src="static/images/p3.png" width="100%" alt="P3 results">
+          </div>
+          <div class="figure-caption">
+            <span class="caption-number">Figure 5</span>
+            <span class="caption-text">Main results on P3.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bibtex-section" id="BibTeX">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered">
+        <div class="column is-four-fifths">
+          <div class="section-header-center reveal">
+            <span class="section-tag">Citation</span>
+            <h2 class="title is-3">BibTeX</h2>
+          </div>
+          <div class="bibtex-card reveal">
+            <pre><code>@article{liao2024instance,
+  title={From instance training to instruction learning: Task adapters generation from instructions},
+  author={Liao, Huanxuan and He, Shizhu and Xu, Yao and Zhang, Yuanzhe and Hao, Yanchao and Liu, Shengping and Liu, Kang and Zhao, Jun},
+  journal={Advances in Neural Information Processing Systems},
+  volume={37},
+  pages={45552--45577},
+  year={2024}
+}</code></pre>
+            <button type="button" class="copy-btn">
+              <i class="fas fa-copy"></i> Copy
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="columns is-centered">
+        <div class="column is-8">
+          <div class="content">
+            <p>
+              This page was built using the
+              <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_self">Academic Project
+                Page Template</a>
+              (from <a href="https://nerfies.github.io" target="_self">Nerfies</a>).
+              You may reuse the source; please link back to this page in the footer.
+              <br>
+              Licensed under
+              <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/" target="_self">CC BY-SA 4.0</a>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../shared/project-nav.js"></script>
+
+</body>
+
+</html>

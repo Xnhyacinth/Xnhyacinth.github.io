@@ -1,0 +1,513 @@
+{
+  "publications": [
+    {
+      "id": "hyco2",
+      "researchArea": "long-context",
+      "title": "HyCo2: Hybrid Context Compression with Global Semantics and Local Evidence",
+      "authors": [
+        "Huanxuan Liao",
+        "Yao Xu",
+        "Shizhu He",
+        "Jun Zhao",
+        "Kang Liu"
+      ],
+      "venue": "ACM TOIS (accepted)",
+      "year": 2026,
+      "type": "journal",
+      "links": {
+        "paper": "https://doi.org/10.1145/3859881",
+        "arxiv": "https://arxiv.org/abs/2505.15774",
+        "code": "https://github.com/Xnhyacinth/HyCo2"
+      },
+      "abstract": "Large Language Models (LLMs) encounter significant challenges in long-sequence inference due to computational inefficiency and redundant processing, driving interest in context compression techniques.",
+      "keywords": [
+        "Context Compression",
+        "Long Context",
+        "Efficiency"
+      ]
+    },
+    {
+      "id": "sparta",
+      "researchArea": "knowledge-adaptation",
+      "title": "Spectral Disentanglement: Rank-Aware Task Adaptation for Rehearsal-free Continual Learning in LLMs",
+      "authors": [
+        "Huanxuan Liao",
+        "Shizhu He",
+        "Yupu Hao",
+        "Yequan Wang",
+        "Wenhao Teng",
+        "Xiangwen Liao",
+        "Jun Zhao",
+        "Kang Liu"
+      ],
+      "venue": "ACL 2026 Main",
+      "year": 2026,
+      "type": "conference",
+      "links": {
+        "paper": "https://aclanthology.org/2026.acl-long.334/",
+        "arxiv": "https://arxiv.org/abs/2502.11482",
+        "code": "https://github.com/Xnhyacinth/SpaRTA"
+      },
+      "abstract": "SpaRTA tackles rehearsal-free continual learning in LLMs with rank-aware spectral disentanglement that separates shared knowledge from task-specific adaptation. It mitigates catastrophic forgetting while preserving efficient transfer across evolving tasks.",
+      "keywords": [
+        "Continual Learning",
+        "Attention",
+        "Task Adaptation"
+      ]
+    },
+    {
+      "id": "spark",
+      "researchArea": "long-context",
+      "title": "SparK: Query-Aware Unstructured Sparsity with Recoverable KV Cache Channel Pruning",
+      "authors": [
+        "Huanxuan Liao",
+        "Yixing Xu",
+        "Shizhu He",
+        "Guanchen Li",
+        "Xuanwu Yin",
+        "Dong Li",
+        "Emad Barsoum",
+        "Jun Zhao",
+        "Kang Liu"
+      ],
+      "venue": "AAAI 2026",
+      "year": 2026,
+      "type": "conference",
+      "links": {
+        "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/40466",
+        "arxiv": "https://arxiv.org/abs/2508.15212",
+        "code": "https://github.com/Xnhyacinth/SparK"
+      },
+      "abstract": "SparK compresses long-context KV caches with query-aware unstructured channel sparsity and a recoverable pruning scheme. It reduces memory and attention cost while preserving answer quality under long-context inference.",
+      "keywords": [
+        "KV Cache",
+        "Sparsity",
+        "Long Context",
+        "Efficiency"
+      ]
+    },
+    {
+      "id": "nesycd",
+      "researchArea": "knowledge-adaptation",
+      "title": "Neural-Symbolic Collaborative Distillation: Advancing Small Language Models for Complex Reasoning Tasks",
+      "authors": [
+        "Huanxuan Liao",
+        "Shizhu He",
+        "Yao Xu",
+        "Yuanzhe Zhang",
+        "Kang Liu",
+        "Jun Zhao"
+      ],
+      "venue": "AAAI 2025",
+      "year": 2025,
+      "type": "conference",
+      "links": {
+        "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/34636",
+        "arxiv": "https://arxiv.org/abs/2409.13203",
+        "code": "https://github.com/Xnhyacinth/NesyCD"
+      },
+      "abstract": "NesyCD distills complex reasoning into small language models by coupling neural learning with symbolic knowledge transfer. It strengthens specialized reasoning skills that are difficult to capture from neural supervision alone.",
+      "keywords": [
+        "Knowledge Distillation",
+        "Neural-Symbolic",
+        "Reasoning"
+      ]
+    },
+    {
+      "id": "skintern",
+      "researchArea": "knowledge-adaptation",
+      "title": "SKIntern: Internalizing Symbolic Knowledge for Distilling Better CoT Capabilities into Small Language Models",
+      "authors": [
+        "Huanxuan Liao",
+        "Shizhu He",
+        "Yupu Hao",
+        "Xiang Li",
+        "Yuanzhe Zhang",
+        "Jun Zhao",
+        "Kang Liu"
+      ],
+      "venue": "COLING 2025",
+      "year": 2025,
+      "type": "conference",
+      "links": {
+        "paper": "https://aclanthology.org/2025.coling-main.215/",
+        "arxiv": "https://arxiv.org/abs/2409.13183",
+        "code": "https://github.com/Xnhyacinth/SKIntern"
+      },
+      "abstract": "SKIntern internalizes symbolic knowledge during CoT distillation so small language models learn stronger reasoning traces instead of only imitating outputs. It improves compact models on reasoning tasks with more effective distillation.",
+      "keywords": [
+        "Chain of Thought",
+        "Symbolic Knowledge",
+        "Distillation"
+      ]
+    },
+    {
+      "id": "aag",
+      "researchArea": "knowledge-adaptation",
+      "title": "Awakening Augmented Generation: Learning to Awaken Internal Knowledge of Large Language Models for Question Answering",
+      "authors": [
+        "Huanxuan Liao",
+        "Shizhu He",
+        "Yao Xu",
+        "Yuanzhe Zhang",
+        "Shengping Liu",
+        "Kang Liu",
+        "Jun Zhao"
+      ],
+      "venue": "COLING 2025",
+      "year": 2025,
+      "type": "conference",
+      "links": {
+        "paper": "https://aclanthology.org/2025.coling-main.89/",
+        "arxiv": "https://arxiv.org/abs/2403.15268",
+        "code": "https://github.com/Xnhyacinth/IAG",
+        "homepage": "https://xnhyacinth.github.io/projects/IAG/"
+      },
+      "abstract": "AAG awakens LLMs' internal knowledge for question answering without relying on external retrieval at inference time. It improves factual QA while avoiding the extra context cost and noise sensitivity of document-based augmentation.",
+      "keywords": [
+        "Question Answering",
+        "Knowledge Augmentation",
+        "RAG"
+      ]
+    },
+    {
+      "id": "tagi",
+      "researchArea": "knowledge-adaptation",
+      "title": "From Instance Training to Instruction Learning: Task Adapters Generation from Instructions",
+      "authors": [
+        "Huanxuan Liao",
+        "Shizhu He",
+        "Yao Xu",
+        "Yuanzhe Zhang",
+        "Yanchao Hao",
+        "Shengping Liu",
+        "Kang Liu",
+        "Jun Zhao"
+      ],
+      "venue": "NeurIPS 2024",
+      "year": 2024,
+      "type": "conference",
+      "links": {
+        "paper": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/50ea4dbd1cff6bd3daef939eff10c092-Abstract-Conference.html",
+        "arxiv": "https://arxiv.org/abs/2406.12382",
+        "code": "https://github.com/Xnhyacinth/TAGI",
+        "homepage": "https://xnhyacinth.github.io/projects/TAGI/"
+      },
+      "abstract": "TAGI generates task adapters directly from natural-language instructions, shifting adaptation from instance-heavy training toward instruction-driven task learning. It improves task generalization when labeled examples are scarce.",
+      "keywords": [
+        "Instruction Learning",
+        "Hypernetwork",
+        "Task Adaptation"
+      ]
+    },
+    {
+      "id": "dynbf",
+      "researchArea": "knowledge-adaptation",
+      "title": "Dynamic Weighted Neural Bellman-Ford Network for Knowledge Graph Reasoning",
+      "authors": [
+        "Huanxuan Liao",
+        "Shizhu He",
+        "Yao Xu",
+        "Kang Liu",
+        "Jun Zhao"
+      ],
+      "venue": "CCKS 2023",
+      "year": 2023,
+      "type": "conference",
+      "links": {
+        "paper": "https://link.springer.com/chapter/10.1007/978-981-99-7224-1_1"
+      },
+      "abstract": "Dynamic Weighted Neural Bellman-Ford Network models relation importance dynamically for different entities and reasoning paths in knowledge graphs. It improves multi-hop reasoning with path-aware message propagation instead of static relation weighting.",
+      "keywords": [
+        "Knowledge Graph",
+        "Neural Network",
+        "Reasoning"
+      ]
+    }
+  ],
+  "preprints": [
+    {
+      "id": "resadapt",
+      "researchArea": "long-context",
+      "title": "ResAdapt: Adaptive Resolution for Efficient Multimodal Reasoning",
+      "authors": [
+        "Huanxuan Liao",
+        "Zhongtao Jiang",
+        "Yupu Hao",
+        "Yuqiao Tan",
+        "Shizhu He",
+        "Ben Wang",
+        "Jun Zhao",
+        "Kun Xu",
+        "Kang Liu"
+      ],
+      "venue": "arXiv",
+      "year": 2026,
+      "type": "preprint",
+      "links": {
+        "arxiv": "https://arxiv.org/abs/2603.28610",
+        "code": "https://github.com/Xnhyacinth/ResAdapt",
+        "homepage": "https://xnhyacinth.github.io/projects/ResAdapt/"
+      },
+      "abstract": "Multimodal Large Language Models (MLLMs) achieve stronger visual understanding by scaling input fidelity, yet the resulting visual token growth makes jointly sustaining high spatial resolution and long temporal context prohibitive. We argue that the bottleneck lies not in how post-encoding representations are compressed but in the volume of pixels the encoder receives, and address it with ResAdapt, an Input-side adaptation framework that learns how much visual budget each frame should receive before encoding. ResAdapt couples a lightweight Allocator with an unchanged MLLM backbone, so the backbone retains its native visual-token interface while receiving an operator-transformed input. We formulate allocation as a contextual bandit and train the Allocator with Cost-Aware Policy Optimization (CAPO), which converts sparse rollout feedback into a stable accuracy-cost learning signal. Across budget-controlled video QA, temporal grounding, and image reasoning tasks, ResAdapt improves low-budget operating points and often lies on or near the efficiency-accuracy frontier, with the clearest gains on reasoning-intensive benchmarks under aggressive compression. Notably, ResAdapt supports up to 16x more frames at the same visual budget while delivering over 15% performance gain.",
+      "keywords": [
+        "Multimodal LLMs",
+        "Efficient Inference",
+        "Visual Resolution",
+        "Reinforcement Learning",
+        "Video Understanding"
+      ]
+    }
+  ],
+  "collaborations": [
+    {
+      "id": "allocembed",
+      "researchArea": "long-context",
+      "title": "Allocate Before You Embed: Adaptive Visual Input Allocation for Video Embeddings",
+      "authors": [
+        "Song Jin",
+        "Zhongtao Jiang",
+        "Chenglei Shen",
+        "Huanxuan Liao",
+        "Haozhe Chi",
+        "Zhiwei Wang",
+        "Kun Xu",
+        "Yong Liu"
+      ],
+      "venue": "arXiv",
+      "year": 2026,
+      "type": "preprint",
+      "role": "Collaborator",
+      "links": {
+        "arxiv": "https://arxiv.org/abs/2609.01778"
+      },
+      "abstract": "AllocEmbed allocates a fixed visual-input budget across more video frames before embedding. Its retrieval-driven allocator preserves temporal coverage and important spatial detail, improving video retrieval under matched budgets and transferring across embedding backbones.",
+      "keywords": ["Video Embeddings", "Adaptive Resolution", "Video Retrieval"]
+    },
+    {
+      "id": "parsp",
+      "researchArea": "knowledge-adaptation",
+      "title": "Harmonizing the Past, Present, and Future: A Null-Space Constrained Region-Specific Method for Continual Learning in LLMs",
+      "authors": [
+        "Jinhui Chen",
+        "Shizhu He",
+        "Xingchang Yang",
+        "Huanxuan Liao",
+        "Yequan Wang",
+        "Xiangwen Liao",
+        "Wenhao Teng",
+        "Kang Liu",
+        "Jun Zhao"
+      ],
+      "venue": "ACL 2026 Main",
+      "year": 2026,
+      "type": "conference",
+      "role": "Collaborator",
+      "links": {
+        "paper": "https://aclanthology.org/2026.acl-long.1244/",
+        "code": "https://github.com/JinhuiBot/PaRSP"
+      },
+      "abstract": "PaRSP harmonizes stability, plasticity, and future capacity in continual LLM adaptation by learning sparse task-specific parameter regions under null-space constraints. It preserves long-term knowledge while sustaining future adaptation, achieving strong results on standard continual learning and long-sequence benchmarks.",
+      "keywords": [
+        "Continual Learning",
+        "LLMs"
+      ]
+    },
+    {
+      "id": "kate",
+      "researchArea": "agent-learning",
+      "title": "Pushing the Limits of LLM Tool Calling via Experiential Knowledge Integration and Activation",
+      "authors": [
+        "Yupu Hao",
+        "Zhuoran Jin",
+        "Huanxuan Liao",
+        "Kang Liu",
+        "Jun Zhao"
+      ],
+      "venue": "ACL 2026 Findings",
+      "year": 2026,
+      "type": "conference",
+      "role": "Collaborator",
+      "links": {
+        "paper": "https://aclanthology.org/2026.findings-acl.710/",
+        "arxiv": "https://arxiv.org/abs/2606.10875",
+        "code": "https://github.com/hypasd-art/KATE"
+      },
+      "abstract": "This work studies how experiential knowledge acquisition, activation, and internalization affect multi-step LLM tool use. Based on these findings, KATE combines experiential knowledge with width-expanded inference and knowledge-aware training, improving BFCL-V3 and AppWorld across model scales.",
+      "keywords": [
+        "Tool Calling",
+        "LLMs"
+      ]
+    },
+    {
+      "id": "tool-use-rl-collapse",
+      "researchArea": "agent-learning",
+      "title": "Why Multi-Step Tool-Use Reinforcement Learning Collapses and How Supervisory Signals Fix It",
+      "authors": [
+        "Yupu Hao",
+        "Zhuoran Jin",
+        "Huanxuan Liao",
+        "Kang Liu",
+        "Jun Zhao"
+      ],
+      "venue": "FAGEN@ICML 2026",
+      "year": 2026,
+      "type": "workshop",
+      "role": "Collaborator",
+      "links": {
+        "arxiv": "https://arxiv.org/abs/2606.26027",
+        "code": "https://github.com/hypasd-art/Tool-RL-Box"
+      },
+      "abstract": "Tool use enables large language models to perform complex tasks, but reinforcement learning alone can be unstable in multi-step tool-use settings. This work analyzes collapse patterns caused by probability spikes in control tokens and studies supervisory signals that stabilize tool-use RL.",
+      "keywords": [
+        "Agentic RL",
+        "Tool Use",
+        "Supervisory Signals"
+      ]
+    },
+    {
+      "id": "bupo",
+      "researchArea": "agent-learning",
+      "title": "Bottom-up Policy Optimization: Your Language Model Policy Secretly Contains Internal Policies",
+      "authors": [
+        "Yuqiao Tan",
+        "Minzheng Wang",
+        "Shizhu He",
+        "Huanxuan Liao",
+        "Chengfeng Zhao",
+        "Qiunan Lu",
+        "Tian Liang",
+        "Jun Zhao",
+        "Kang Liu"
+      ],
+      "venue": "EMNLP 2026 Main (Oral)",
+      "year": 2026,
+      "type": "conference",
+      "role": "Collaborator",
+      "links": {
+        "arxiv": "https://arxiv.org/abs/2512.19673",
+        "code": "https://github.com/Trae1ounG/BuPO"
+      },
+      "abstract": "Bottom-up Policy Optimization decomposes an LLM policy into internal layer and modular policies, then optimizes lower layers to reconstruct the reasoning foundation from the bottom up for stronger complex-reasoning performance.",
+      "keywords": [
+        "Policy Optimization",
+        "Reinforcement Learning",
+        "Reasoning"
+      ]
+    },
+    {
+      "id": "lclm-survey",
+      "researchArea": "long-context",
+      "title": "A Comprehensive Survey on Long Context Language Modeling",
+      "authors": [
+        "Jiaheng Liu",
+        "Dawei Zhu",
+        "Zhiqi Bai",
+        "Yancheng He",
+        "Huanxuan Liao",
+        "Haoran Que",
+        "Zekun Wang",
+        "et al."
+      ],
+      "venue": "arXiv",
+      "year": 2025,
+      "type": "survey",
+      "role": "Core Contributor",
+      "links": {
+        "arxiv": "https://arxiv.org/abs/2503.17407",
+        "code": "https://github.com/LCLM-Horizon/A-Comprehensive-Survey-For-Long-Context-Language-Modeling"
+      },
+      "abstract": "Efficient processing of long contexts has been a persistent pursuit in Natural Language Processing. With the growing number of long documents, dialogues, and other textual data, it is important to develop Long Context Language Models (LCLMs) that can process and analyze extensive inputs in an effective and efficient way.",
+      "keywords": [
+        "Survey",
+        "Long Context",
+        "Language Models"
+      ]
+    },
+    {
+      "id": "etapp",
+      "researchArea": "agent-learning",
+      "title": "Evaluating Personalized Tool-Augmented LLMs from the Perspectives of Personalization and Proactivity",
+      "authors": ["Yupu Hao", "Pengfei Cao", "Zhuoran Jin", "Huanxuan Liao", "Yubo Chen", "Kang Liu", "Jun Zhao"],
+      "venue": "ACL 2025 Main",
+      "year": 2025,
+      "type": "conference",
+      "role": "Collaborator",
+      "links": {
+        "paper": "https://aclanthology.org/2025.acl-long.1064/",
+        "arxiv": "https://arxiv.org/abs/2503.00771",
+        "code": "https://github.com/hypasd-art/ETAPP"
+      },
+      "abstract": "ETAPP evaluates personalized tool-augmented LLMs along both personalization and proactivity, providing a benchmark for user-aligned tool use. It exposes gaps missed by evaluations that focus on only one of the two dimensions.",
+      "keywords": ["Tool Learning", "Personalization", "Benchmark"]
+    },
+    {
+      "id": "citi",
+      "researchArea": "agent-learning",
+      "title": "CITI: Enhancing Tool Utilizing Ability in Large Language Models without Sacrificing General Performance",
+      "authors": ["Yupu Hao", "Pengfei Cao", "Zhuoran Jin", "Huanxuan Liao", "Yubo Chen", "Kang Liu", "Jun Zhao"],
+      "venue": "AAAI 2025",
+      "year": 2025,
+      "type": "conference",
+      "role": "Collaborator",
+      "links": {
+        "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/34573",
+        "arxiv": "https://arxiv.org/abs/2409.13202",
+        "code": "https://github.com/hypasd-art/CITI"
+      },
+      "abstract": "CITI improves tool-use ability in large language models without sacrificing their general capabilities. It balances tool specialization and general performance with an efficient adaptation strategy.",
+      "keywords": ["Tool Learning", "LoRA", "Efficiency"]
+    },
+    {
+      "id": "dyprag",
+      "researchArea": "knowledge-adaptation",
+      "title": "Dynamic Parametric Retrieval Augmented Generation for Test-time Knowledge Enhancement",
+      "authors": ["Yuqiao Tan", "Shizhu He", "Huanxuan Liao", "Jun Zhao", "Kang Liu"],
+      "venue": "NeurIPS 2026 TTCL Workshop",
+      "year": 2026,
+      "type": "workshop",
+      "role": "Collaborator",
+      "links": {
+        "arxiv": "https://arxiv.org/abs/2503.23895",
+        "code": "https://github.com/Trae1ounG/DyPRAG",
+        "homepage": "https://trae1oung.github.io/DyPRAG/"
+      },
+      "abstract": "Retrieval-augmented generation (RAG) enhances large language models (LLMs) by retrieving relevant documents from external sources and incorporating them into the context. While it improves reliability by providing factual texts, it significantly increases inference costs as context length grows.",
+      "keywords": ["RAG", "Parametric Knowledge", "Test-time Enhancement"]
+    },
+    {
+      "id": "ship",
+      "researchArea": "knowledge-adaptation",
+      "title": "Shuttle Between Symbolic Instructions and Neural Parameters of Large Language Models",
+      "authors": ["Wangtao Sun", "Haotian Xu", "Huanxuan Liao", "Xuanqing Yu", "Zhongtao Jiang", "Shizhu He", "Jun Zhao", "Kang Liu"],
+      "venue": "ACL 2026 Main",
+      "year": 2026,
+      "type": "conference",
+      "role": "Collaborator",
+      "links": {
+        "paper": "https://aclanthology.org/2026.acl-long.1269/",
+        "arxiv": "https://arxiv.org/abs/2502.02315",
+        "code": "https://github.com/forangel2014/Shuttle-Between-Instructions-Parameters"
+      },
+      "abstract": "SHIP shuttles between symbolic instructions and neural parameters, unifying instruction construction with parameter adaptation for LLMs. It improves task transfer by bridging symbolic task descriptions and model-side learning.",
+      "keywords": ["Instruction Learning", "Symbolic Instructions", "Parameter Adaptation"]
+    },
+    {
+      "id": "lmtuner",
+      "researchArea": "knowledge-adaptation",
+      "title": "LMTuner: An user-friendly and highly-integrable Training Framework for fine-tuning Large Language Models",
+      "authors": ["Yixuan Weng", "Zhiqi Wang", "Huanxuan Liao", "Shizhu He", "Shengping Liu", "Kang Liu", "Jun Zhao"],
+      "venue": "arXiv",
+      "year": 2023,
+      "type": "preprint",
+      "role": "Collaborator",
+      "links": {
+        "arxiv": "https://arxiv.org/abs/2308.10252",
+        "code": "https://github.com/WENGSYX/LMTuner",
+        "homepage": "https://wengsyx.github.io/LMTuner/"
+      },
+      "abstract": "With the burgeoning development in the realm of large language models (LLMs), the demand for efficient incremental training tailored to specific industries and domains continues to increase. Currently, the predominantly employed frameworks lack modular design, it often takes a lot of coding work to kickstart the training of LLM.",
+      "keywords": ["Training Framework", "Fine-tuning", "DeepSpeed"]
+    }
+  ]
+}

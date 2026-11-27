@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="description"
+    content="Awakening Augmented Generation (IAG): Learning to Awaken Internal Knowledge of Large Language Models for Question Answering — COLING 2025">
+  <meta name="keywords" content="IAG, Awakening Augmented Generation, COLING 2025, Question Answering">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>IAG — Awakening Augmented Generation (COLING 2025)</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/icon/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/icon/apple-touch-icon.png">
+  <link rel="shortcut icon" href="/assets/icon/favicon.ico">
+  <meta name="apple-mobile-web-app-title" content="Huanxuan Liao">
+  <link rel="manifest" href="/assets/icon/site.webmanifest">
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro" rel="stylesheet">
+
+  <link rel="stylesheet" href="static/css/bulma.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1.9.4/css/academicons.min.css">
+  <link rel="stylesheet" href="static/css/index.css">
+  <link rel="stylesheet" href="../shared/project.css">
+</head>
+
+<body>
+  <div class="project-nav-container">
+    <label class="sr-only" for="project-jump-iag">Jump to project</label>
+    <div class="project-select-shell">
+      <span class="project-select-icon" aria-hidden="true"><i class="fas fa-layer-group"></i></span>
+      <select id="project-jump-iag" class="project-select" data-current="iag" title="Navigate between projects">
+        <option value="" disabled>Navigate</option>
+        <optgroup label="Site">
+          <option value="/">Homepage</option>
+          <option value="/projects/">All projects</option>
+        </optgroup>
+        <optgroup label="Survey">
+          <option value="/projects/Awesome-LCLM/">Awesome-LCLM</option>
+        </optgroup>
+        <optgroup label="Projects">
+          <option value="/projects/ResAdapt/">ResAdapt</option>
+          <option value="/projects/IAG/" selected>IAG</option>
+          <option value="/projects/TAGI/">TAGI</option>
+          <option value="https://quantaalpha.com/Distill-Yourself/">Distill Yourself</option>
+        </optgroup>
+        <optgroup label="Collaborations">
+          <option value="https://trae1oung.github.io/DyPRAG/">DyPRAG</option>
+          <option value="https://wengsyx.github.io/LMTuner/">LMTuner</option>
+        </optgroup>
+      </select>
+    </div>
+  </div>
+
+  <div class="venue-ribbon venue-ribbon--coling" role="status" aria-label="Publication venue">
+    <div class="venue-ribbon-inner">
+      <span class="venue-badge"><i class="fas fa-award" aria-hidden="true"></i> COLING 2025</span>
+      <span class="venue-text">The 31st International Conference on Computational Linguistics · pp. 1333–1352</span>
+    </div>
+  </div>
+
+  <section class="hero">
+    <div class="hero-body">
+      <div class="container is-max-desktop">
+        <div class="columns is-centered">
+          <div class="column has-text-centered">
+            <h1 class="title is-2 publication-title reveal"><span class="rainbow-text">Awakening Augmented
+                Generation</span>: Learning to Awaken Internal Knowledge of Large Language Models for Question Answering
+            </h1>
+            <div class="is-size-5 publication-authors reveal">
+              <span class="author-block">
+                <a href="https://xnhyacinth.github.io/" target="_self">Huanxuan Liao</a><sup>1,2</sup>,</span>
+              <span class="author-block">
+                <a href="https://nlpr.ia.ac.cn/cip/shizhuhe/" target="_self">Shizhu He</a><sup>&dagger;1,2</sup>,</span>
+              <span class="author-block">
+                <span>Yao Xu</span><sup>1,2</sup>,</span>
+              <span class="author-block">
+                <span>Yuanzhe Zhang</span><sup>1,2</sup>,</span>
+              <span class="author-block">
+                <span>Shengping Liu</span><sup>3</sup>,</span>
+              <span class="author-block">
+                <a href="https://nlpr.ia.ac.cn/cip/~liukang/index.html" target="_self">Kang Liu</a><sup>1,2</sup>,</span>
+              <span class="author-block">
+                <span>Jun Zhao</span><sup>1,2</sup></span>
+            </div>
+
+            <div class="is-size-5 publication-authors reveal">
+              <span class="author-block"><sup>1</sup>The Laboratory of Cognition and Decision Intelligence for Complex
+                Systems, Institute of Automation, Chinese Academy of Sciences, Beijing, China</span>
+              <span class="author-block"><sup>2</sup>School of Artificial Intelligence, University of Chinese Academy of
+                Sciences, Beijing, China</span>
+              <span class="author-block"><sup>3</sup>Unisound, Beijing, China</span>
+            </div>
+
+            <div class="is-size-6 publication-authors reveal">
+              <span class="author-block"><sup>&dagger;</sup>Corresponding Author</span>
+            </div>
+
+            <div class="column has-text-centered reveal">
+              <div class="publication-links">
+                <span class="link-block">
+                  <a href="https://arxiv.org/abs/2403.15268" target="_self"
+                    class="external-link button is-normal is-rounded is-dark">
+                    <span class="icon">
+                      <i class="ai ai-arxiv"></i>
+                    </span>
+                    <span>ArXiv</span>
+                  </a>
+                </span>
+                <span class="link-block">
+                  <a href="static/pdfs/IAG.pdf" target="_self"
+                    class="external-link button is-normal is-rounded is-dark">
+                    <span class="icon">
+                      <i class="fas fa-file-pdf"></i>
+                    </span>
+                    <span>Paper</span>
+                  </a>
+                </span>
+                <span class="link-block">
+                  <a href="https://github.com/Xnhyacinth/IAG" target="_self"
+                    class="external-link button is-normal is-rounded is-dark">
+                    <span class="icon">
+                      <i class="fab fa-github"></i>
+                    </span>
+                    <span>Code</span>
+                  </a>
+                </span>
+              </div>
+              <p class="is-size-6" style="margin-top:0.85rem;">
+                <a href="mailto:liaohuanxuan2023@ia.ac.cn"><i class="fas fa-envelope" aria-hidden="true"></i>
+                  liaohuanxuan2023@ia.ac.cn</a>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section hero is-light abstract-section" id="abstract">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered has-text-centered">
+        <div class="column is-four-fifths">
+          <div class="abstract-card reveal">
+            <div class="section-header">
+              <span class="section-icon"><i class="fas fa-quote-left"></i></span>
+              <h2 class="title is-3">Abstract</h2>
+            </div>
+            <div class="content has-text-justified">
+              <p>
+                Retrieval-Augmented-Generation and Generation-Augmented-Generation have been proposed to enhance the
+                knowledge required for question answering over Large Language Models (LLMs). However, the former relies on
+                external resources, and both require incorporating explicit documents into the context, which increases
+                execution costs and susceptibility to noise data. Recent works indicate that LLMs have modeled rich
+                knowledge, albeit not effectively triggered or awakened. Inspired by this, we propose a novel
+                knowledge-augmented framework, <span class="highlight">Awakening Augmented Generation (IAG)</span>, which simulates the human capacity
+                to compensate for knowledge deficits while answering questions solely through imagination, thereby
+                awakening relevant knowledge in LLMs without relying on external resources. Guided by IAG, we propose an
+                imagine richer context method for question answering (IMcQA). IMcQA consists of two modules: explicit
+                imagination, which generates a short dummy document by learning from long context compression, and
+                implicit imagination, which creates flexible adapters by distilling from a teacher model with a long
+                context. Experimental results on three datasets demonstrate that IMcQA exhibits significant advantages in
+                both open-domain and closed-book settings, as well as in out-of-distribution generalization.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="overview">
+    <div class="container is-max-desktop">
+      <div class="section-header-center reveal">
+        <span class="section-tag">Architecture</span>
+        <h2 class="title is-3"><span class="rainbow-text">IAG</span> Overview</h2>
+        <p class="section-subtitle">Comparison with RAG and GAG approaches</p>
+      </div>
+      <div class="content has-text-justified reveal">
+        <p>
+          Compared with RAG and GAG, the proposed IAG eschews external resources, generates a shorter context
+          (explicitly imagination) and creates flexible adapters (implicitly imagination) for each question.
+        </p>
+        <div class="figure-container">
+          <div class="figure-frame">
+            <img width="100%" src="static/images/over.png" alt="IAG Overview">
+          </div>
+          <div class="figure-caption">
+            <span class="caption-number">Figure 1</span>
+            <span class="caption-text">Overview of IAG framework compared with RAG and GAG approaches.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="model">
+    <div class="container is-max-desktop">
+      <div class="section-header-center reveal">
+        <span class="section-tag">Model Design</span>
+        <h2 class="title is-3"><span class="rainbow-text">IAG</span> Model</h2>
+        <p class="section-subtitle">Explicit and Implicit Imagination modules</p>
+      </div>
+      <div class="content has-text-justified reveal">
+        <p>
+          IMcQA comprises two main modules. Explicit imagination with long context compression learns to imagine a
+          short dummy document. And implicit imagination with the hypernetwork models' hidden knowledge that
+          learns a shared knowledge feature projection across questions. The hypernetwork is trained to
+          generate lightweight LoRA modules, aiming to align the question and the internal knowledge. Besides,
+          there is long context distillation in training, which learns the teacher's rich representations to
+          compensate for missing knowledge in imagination.
+        </p>
+        <div class="figure-container">
+          <div class="figure-frame">
+            <img width="100%" src="static/images/model.png" alt="IAG Model">
+          </div>
+          <div class="figure-caption">
+            <span class="caption-number">Figure 2</span>
+            <span class="caption-text">Detailed architecture of IAG with explicit and implicit imagination modules.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section results-section" id="evaluation">
+    <div class="container is-max-desktop">
+      <div class="section-header-center reveal">
+        <span class="section-tag">Experiments</span>
+        <h2 class="title is-3"><span class="rainbow-text">IAG</span> Evaluation</h2>
+        <p class="section-subtitle">Results on NQ, TQA, and WQ datasets</p>
+      </div>
+      <div class="content has-text-justified reveal">
+        <p>
+          Results of our main supervised setting experiment on NQ, TQA, WQ datasets. The backbone model is
+          T5-large(800M) and T5-xl(3b).
+        </p>
+        <div class="figure-container">
+          <div class="figure-frame">
+            <img width="100%" src="static/images/main.png" alt="Main Results">
+          </div>
+          <div class="figure-caption">
+            <span class="caption-number">Figure 3</span>
+            <span class="caption-text">Supervised setting results on NQ, TQA, and WQ datasets with T5 models.</span>
+          </div>
+        </div>
+
+        <p>
+          Results of our main zero-shot setting experiment on NQ, TQA, WQ datasets. The backbone model is
+          Llama2-7b and Llama2-13b.
+        </p>
+        <div class="figure-container">
+          <div class="figure-frame">
+            <img width="100%" src="static/images/zero.png" alt="Zero-shot Results">
+          </div>
+          <div class="figure-caption">
+            <span class="caption-number">Figure 4</span>
+            <span class="caption-text">Zero-shot setting results on NQ, TQA, and WQ datasets with Llama2 models.</span>
+          </div>
+        </div>
+
+        <p>
+          Results of our OOD results.
+        </p>
+        <div class="figure-container">
+          <div class="figure-frame">
+            <img width="100%" src="static/images/ood.png" alt="OOD Results">
+          </div>
+          <div class="figure-caption">
+            <span class="caption-number">Figure 5</span>
+            <span class="caption-text">Out-of-distribution generalization results.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bibtex-section" id="BibTeX">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered">
+        <div class="column is-four-fifths">
+          <div class="section-header-center reveal">
+            <span class="section-tag">Citation</span>
+            <h2 class="title is-3">BibTeX</h2>
+          </div>
+          <div class="bibtex-card reveal">
+            <pre><code>@inproceedings{liao2025awakening,
+  title={Awakening Augmented Generation: Learning to Awaken Internal Knowledge of Large Language Models for Question Answering},
+  author={Liao, Huanxuan and He, Shizhu and Xu, Yao and Zhang, Yuanzhe and Liu, Shengping and Liu, Kang and Zhao, Jun},
+  booktitle={Proceedings of the 31st International Conference on Computational Linguistics},
+  pages={1333--1352},
+  year={2025}
+}</code></pre>
+            <button type="button" class="copy-btn">
+              <i class="fas fa-copy"></i> Copy
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="columns is-centered">
+        <div class="column is-8">
+          <div class="content">
+            <p>
+              This page was built using the
+              <a href="https://github.com/eliahuhorwitz/Academic-project-page-template">Academic
+                Project Page Template</a>
+              (from <a href="https://nerfies.github.io">Nerfies</a>).
+              <br>
+              Licensed under
+              <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../shared/project-nav.js"></script>
+
+</body>
+
+</html>
