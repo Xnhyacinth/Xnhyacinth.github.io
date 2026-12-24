@@ -1,6 +1,38 @@
 {
   "publications": [
     {
+      "id": "resadapt",
+      "researchArea": "long-context",
+      "title": "ResAdapt: Adaptive Resolution for Efficient Multimodal Reasoning",
+      "authors": [
+        "Huanxuan Liao",
+        "Zhongtao Jiang",
+        "Yupu Hao",
+        "Yuqiao Tan",
+        "Shizhu He",
+        "Ben Wang",
+        "Jun Zhao",
+        "Kun Xu",
+        "Kang Liu"
+      ],
+      "venue": "ICLR 2027",
+      "year": 2027,
+      "type": "conference",
+      "links": {
+        "arxiv": "https://arxiv.org/abs/2603.28610",
+        "code": "https://github.com/Xnhyacinth/ResAdapt",
+        "homepage": "https://xnhyacinth.github.io/projects/ResAdapt/"
+      },
+      "abstract": "Multimodal Large Language Models (MLLMs) achieve stronger visual understanding by scaling input fidelity, yet the resulting visual token growth makes jointly sustaining high spatial resolution and long temporal context prohibitive. We argue that the bottleneck lies not in how post-encoding representations are compressed but in the volume of pixels the encoder receives, and address it with ResAdapt, an Input-side adaptation framework that learns how much visual budget each frame should receive before encoding. ResAdapt couples a lightweight Allocator with an unchanged MLLM backbone, so the backbone retains its native visual-token interface while receiving an operator-transformed input. We formulate allocation as a contextual bandit and train the Allocator with Cost-Aware Policy Optimization (CAPO), which converts sparse rollout feedback into a stable accuracy-cost learning signal. Across budget-controlled video QA, temporal grounding, and image reasoning tasks, ResAdapt improves low-budget operating points and often lies on or near the efficiency-accuracy frontier, with the clearest gains on reasoning-intensive benchmarks under aggressive compression. Notably, ResAdapt supports up to 16x more frames at the same visual budget while delivering over 15% performance gain.",
+      "keywords": [
+        "Multimodal LLMs",
+        "Efficient Inference",
+        "Visual Resolution",
+        "Reinforcement Learning",
+        "Video Understanding"
+      ]
+    },
+    {
       "id": "hyco2",
       "researchArea": "long-context",
       "title": "HyCo2: Hybrid Context Compression with Global Semantics and Local Evidence",
@@ -225,40 +257,7 @@
       ]
     }
   ],
-  "preprints": [
-    {
-      "id": "resadapt",
-      "researchArea": "long-context",
-      "title": "ResAdapt: Adaptive Resolution for Efficient Multimodal Reasoning",
-      "authors": [
-        "Huanxuan Liao",
-        "Zhongtao Jiang",
-        "Yupu Hao",
-        "Yuqiao Tan",
-        "Shizhu He",
-        "Ben Wang",
-        "Jun Zhao",
-        "Kun Xu",
-        "Kang Liu"
-      ],
-      "venue": "arXiv",
-      "year": 2026,
-      "type": "preprint",
-      "links": {
-        "arxiv": "https://arxiv.org/abs/2603.28610",
-        "code": "https://github.com/Xnhyacinth/ResAdapt",
-        "homepage": "https://xnhyacinth.github.io/projects/ResAdapt/"
-      },
-      "abstract": "Multimodal Large Language Models (MLLMs) achieve stronger visual understanding by scaling input fidelity, yet the resulting visual token growth makes jointly sustaining high spatial resolution and long temporal context prohibitive. We argue that the bottleneck lies not in how post-encoding representations are compressed but in the volume of pixels the encoder receives, and address it with ResAdapt, an Input-side adaptation framework that learns how much visual budget each frame should receive before encoding. ResAdapt couples a lightweight Allocator with an unchanged MLLM backbone, so the backbone retains its native visual-token interface while receiving an operator-transformed input. We formulate allocation as a contextual bandit and train the Allocator with Cost-Aware Policy Optimization (CAPO), which converts sparse rollout feedback into a stable accuracy-cost learning signal. Across budget-controlled video QA, temporal grounding, and image reasoning tasks, ResAdapt improves low-budget operating points and often lies on or near the efficiency-accuracy frontier, with the clearest gains on reasoning-intensive benchmarks under aggressive compression. Notably, ResAdapt supports up to 16x more frames at the same visual budget while delivering over 15% performance gain.",
-      "keywords": [
-        "Multimodal LLMs",
-        "Efficient Inference",
-        "Visual Resolution",
-        "Reinforcement Learning",
-        "Video Understanding"
-      ]
-    }
-  ],
+  "preprints": [],
   "collaborations": [
     {
       "id": "allocembed",
@@ -274,9 +273,9 @@
         "Kun Xu",
         "Yong Liu"
       ],
-      "venue": "arXiv",
-      "year": 2026,
-      "type": "preprint",
+      "venue": "ICLR 2027",
+      "year": 2027,
+      "type": "conference",
       "role": "Collaborator",
       "links": {
         "arxiv": "https://arxiv.org/abs/2609.01778"

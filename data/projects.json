@@ -18,7 +18,7 @@
       "navLabel": "ResAdapt",
       "title": "Adaptive Resolution for Efficient Multimodal Reasoning",
       "badge": "Multimodal · Efficiency",
-      "meta": "arXiv 2026 · Video QA & grounding · CAPO",
+      "meta": "ICLR 2027 · Video QA & grounding · CAPO",
       "description": "A lightweight allocator decides how much visual budget each frame gets before encoding, improving the efficiency–accuracy trade-off under aggressive compression with a frozen MLLM.",
       "url": "/projects/ResAdapt/",
       "linkType": "project-homepage",

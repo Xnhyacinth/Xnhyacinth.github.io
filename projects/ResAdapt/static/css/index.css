@@ -37,6 +37,85 @@ html {
   scroll-behavior: smooth;
 }
 
+/* Conference venue ribbon */
+.venue-ribbon {
+  position: relative;
+  z-index: 900;
+  padding: 0.75rem 1rem;
+  padding-right: min(280px, 32vw);
+  padding-top: calc(3.25rem + 0.35rem);
+  background: linear-gradient(105deg, rgba(29, 78, 216, 0.12) 0%, rgba(37, 99, 235, 0.1) 50%, rgba(14, 165, 233, 0.08) 100%);
+  border-bottom: 1px solid rgba(26, 26, 46, 0.08);
+  animation: venueIn 0.65s cubic-bezier(0.4, 0, 0.2, 1) both;
+}
+
+.venue-ribbon--iclr .venue-badge {
+  color: #1d4ed8;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(29, 78, 216, 0.18);
+  box-shadow: 0 2px 12px rgba(29, 78, 216, 0.12);
+}
+
+.venue-ribbon-inner {
+  max-width: 960px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+  text-align: center;
+}
+
+.venue-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #1d4ed8;
+  background: rgba(255, 255, 255, 0.85);
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  box-shadow: 0 2px 12px rgba(29, 78, 216, 0.12);
+}
+
+.venue-text {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text-dark);
+  opacity: 0.92;
+}
+
+@keyframes venueIn {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .venue-ribbon {
+    padding-right: 1rem;
+    padding-top: calc(3rem + 0.25rem);
+  }
+
+  .venue-text {
+    font-size: 0.8rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .venue-ribbon {
+    animation: none;
+  }
+}
+
 /* ============================================
    HERO SECTION
    ============================================ */
