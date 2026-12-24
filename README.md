@@ -24,9 +24,9 @@ The website hosts four CV documents:
 
 The selected CV follows [Yan Dai's CV](https://yandaichn.github.io/CV_Yan.pdf)
 with publications grouped by research area and leading `[Venue'YY]` labels.
-Editable sources and the build/synchronization command live in the papers
-repository's `career/resume/` directory. Keep these deployment copies synchronized
-from those sources; avoid editing PDF text directly.
+Editable sources and the build/synchronization command are kept outside this
+public repository. Keep these deployment copies synchronized from those sources;
+avoid editing PDF text directly.
 
 The sitemap lists the homepage CV at `/assets/CV_Academic.pdf`.
 
