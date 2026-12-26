@@ -1743,6 +1743,19 @@ a.nav-dropdown-item {
   border-color: rgba(236, 72, 153, 0.24);
 }
 
+.news-badge.badge-hfdaily {
+  padding: 0.2rem 0.5rem;
+  border-radius: var(--radius-sm);
+  background: rgba(245, 158, 11, 0.12);
+  color: #9a5b00;
+  border-color: rgba(245, 158, 11, 0.32);
+  text-decoration: none;
+}
+
+.news-badge.badge-hfdaily:hover {
+  border-color: currentColor;
+}
+
 .news-badge.badge-venue-default {
   background: var(--chip-bg);
   color: var(--text-secondary);
@@ -1795,6 +1808,12 @@ a.nav-dropdown-item {
   background: rgba(244, 114, 182, 0.12);
   color: #f9a8d4;
   border-color: rgba(244, 114, 182, 0.24);
+}
+
+[data-theme="dark"] .news-badge.badge-hfdaily {
+  background: rgba(251, 191, 36, 0.12);
+  color: #fcd34d;
+  border-color: rgba(251, 191, 36, 0.28);
 }
 
 [data-theme="dark"] .news-badge.badge-venue-default {

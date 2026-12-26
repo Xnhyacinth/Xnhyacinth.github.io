@@ -21,8 +21,10 @@
       "links": {
         "arxiv": "https://arxiv.org/abs/2603.28610",
         "code": "https://github.com/Xnhyacinth/ResAdapt",
-        "homepage": "https://xnhyacinth.github.io/projects/ResAdapt/"
+        "homepage": "https://xnhyacinth.github.io/projects/ResAdapt/",
+        "hfdaily": "https://huggingface.co/papers/date/2026-03-31"
       },
+      "hfDailyDate": "2026-03-31",
       "abstract": "Multimodal Large Language Models (MLLMs) achieve stronger visual understanding by scaling input fidelity, yet the resulting visual token growth makes jointly sustaining high spatial resolution and long temporal context prohibitive. We argue that the bottleneck lies not in how post-encoding representations are compressed but in the volume of pixels the encoder receives, and address it with ResAdapt, an Input-side adaptation framework that learns how much visual budget each frame should receive before encoding. ResAdapt couples a lightweight Allocator with an unchanged MLLM backbone, so the backbone retains its native visual-token interface while receiving an operator-transformed input. We formulate allocation as a contextual bandit and train the Allocator with Cost-Aware Policy Optimization (CAPO), which converts sparse rollout feedback into a stable accuracy-cost learning signal. Across budget-controlled video QA, temporal grounding, and image reasoning tasks, ResAdapt improves low-budget operating points and often lies on or near the efficiency-accuracy frontier, with the clearest gains on reasoning-intensive benchmarks under aggressive compression. Notably, ResAdapt supports up to 16x more frames at the same visual budget while delivering over 15% performance gain.",
       "keywords": [
         "Multimodal LLMs",
@@ -117,6 +119,23 @@
         "Long Context",
         "Efficiency"
       ]
+    },
+    {
+      "id": "operate",
+      "researchArea": "agent-learning",
+      "title": "OPERATE",
+      "authors": [
+        "Huanxuan Liao",
+        "Yupu Hao",
+        "Shizhu He",
+        "Jun Zhao",
+        "Kang Liu"
+      ],
+      "type": "project",
+      "links": {
+        "code": "https://github.com/Xnhyacinth/OPERATE",
+        "huggingface": "https://huggingface.co/datasets/Xnhyacinth/OPERATE"
+      }
     },
     {
       "id": "nesycd",
@@ -260,6 +279,43 @@
   "preprints": [],
   "collaborations": [
     {
+      "id": "3dgameagentbench",
+      "researchArea": "agent-learning",
+      "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+      "authors": [
+        "Yuanhang Xiao",
+        "Weijia Zhang",
+        "Qiyi Wang",
+        "Dongming Zhang",
+        "Zetao Lian",
+        "Ruiqi Chen",
+        "Yuhang Tian",
+        "Haozhe Wang",
+        "Haotian Ren",
+        "Honglin Lin",
+        "Huanxuan Liao",
+        "et al."
+      ],
+      "venue": "arXiv",
+      "year": 2026,
+      "type": "preprint",
+      "role": "Collaborator",
+      "links": {
+        "arxiv": "https://arxiv.org/abs/2612.41291",
+        "code": "https://github.com/suyoumo/3DGameAgentBench",
+        "homepage": "https://3dgameagentbench.github.io/",
+        "hfdaily": "https://huggingface.co/papers/date/2026-12-25"
+      },
+      "hfDailyDate": "2026-12-25",
+      "abstract": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. For each saved build, the request history determines which behaviors to test and what each test should expect. We rank agents on the delivered games and replay selected tests across builds to determine when failures first appear and whether requested changes persist. Among 25 agent configurations, the top two switched places when we added tests for earlier requirements still in force. We evaluated 1,525 builds with both earlier and final-turn tests. Of the 53 that passed every final-turn test, 25 failed at least one earlier test. In a separate study of 19 rule changes, 72 of 76 runs met the new rule when it took effect. All 72 met it at every subsequent check through delivery.",
+      "keywords": [
+        "Coding Agents",
+        "3D Game Generation",
+        "Benchmark",
+        "Multi-turn Requirements"
+      ]
+    },
+    {
       "id": "allocembed",
       "researchArea": "long-context",
       "title": "Allocate Before You Embed: Adaptive Visual Input Allocation for Video Embeddings",
@@ -355,8 +411,10 @@
       "role": "Collaborator",
       "links": {
         "arxiv": "https://arxiv.org/abs/2606.26027",
-        "code": "https://github.com/hypasd-art/Tool-RL-Box"
+        "code": "https://github.com/hypasd-art/Tool-RL-Box",
+        "hfdaily": "https://huggingface.co/papers/date/2026-06-26"
       },
+      "hfDailyDate": "2026-06-26",
       "abstract": "Tool use enables large language models to perform complex tasks, but reinforcement learning alone can be unstable in multi-step tool-use settings. This work analyzes collapse patterns caused by probability spikes in control tokens and studies supervisory signals that stabilize tool-use RL.",
       "keywords": [
         "Agentic RL",
@@ -385,8 +443,10 @@
       "role": "Collaborator",
       "links": {
         "arxiv": "https://arxiv.org/abs/2512.19673",
-        "code": "https://github.com/Trae1ounG/BuPO"
+        "code": "https://github.com/Trae1ounG/BuPO",
+        "hfdaily": "https://huggingface.co/papers/date/2025-12-24"
       },
+      "hfDailyDate": "2025-12-24",
       "abstract": "Bottom-up Policy Optimization decomposes an LLM policy into internal layer and modular policies, then optimizes lower layers to reconstruct the reasoning foundation from the bottom up for stronger complex-reasoning performance.",
       "keywords": [
         "Policy Optimization",
@@ -414,8 +474,10 @@
       "role": "Core Contributor",
       "links": {
         "arxiv": "https://arxiv.org/abs/2503.17407",
-        "code": "https://github.com/LCLM-Horizon/A-Comprehensive-Survey-For-Long-Context-Language-Modeling"
+        "code": "https://github.com/LCLM-Horizon/A-Comprehensive-Survey-For-Long-Context-Language-Modeling",
+        "hfdaily": "https://huggingface.co/papers/date/2025-03-24"
       },
+      "hfDailyDate": "2025-03-24",
       "abstract": "Efficient processing of long contexts has been a persistent pursuit in Natural Language Processing. With the growing number of long documents, dialogues, and other textual data, it is important to develop Long Context Language Models (LCLMs) that can process and analyze extensive inputs in an effective and efficient way.",
       "keywords": [
         "Survey",

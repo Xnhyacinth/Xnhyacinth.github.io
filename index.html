@@ -461,6 +461,11 @@
 						<time class="news-date" datetime="2026-12">Dec 2026</time>
 						<div class="news-content">
 							<p class="news-headline"><span class="news-type type-paper">Paper</span>
+								<a href="https://arxiv.org/abs/2612.41291">3DGameAgentBench</a> released on arXiv
+								<span class="news-role">(co-author)</span>;
+								<a href="https://3dgameagentbench.github.io/">Project</a>;
+								<a href="https://huggingface.co/papers/date/2026-12-25" class="news-badge badge-hfdaily">HF Daily · Dec 25</a>.</p>
+							<p class="news-headline"><span class="news-type type-paper">Paper</span>
 								Two papers accepted to <span class="news-badge badge-iclr">ICLR'27</span>.
 								<a href="https://arxiv.org/abs/2603.28610">ResAdapt</a> <span class="news-role">(first author)</span>;
 								<a href="https://arxiv.org/abs/2609.01778">AllocEmbed</a> <span class="news-role">(co-author)</span>.</p>
@@ -522,7 +527,8 @@
 						<div class="news-content">
 							<p class="news-headline"><span class="news-type type-project">Project</span>
 								<a href="projects/ResAdapt/">ResAdapt</a> released with <a
-									href="https://github.com/Xnhyacinth/ResAdapt">code</a>.</p>
+									href="https://github.com/Xnhyacinth/ResAdapt">code</a>
+								<a href="https://huggingface.co/papers/date/2026-03-31" class="news-badge badge-hfdaily">HF Daily · Mar 31</a>.</p>
 						</div>
 					</li>
 					<li class="news-item">
@@ -640,6 +646,7 @@
 								<option value="conference">Conference</option>
 								<option value="workshop">Workshop</option>
 								<option value="preprint">Preprint</option>
+								<option value="project">Project</option>
 								<option value="survey">Survey</option>
 							</select>
 						</label>
@@ -1013,7 +1020,8 @@
 			return 'badge-venue-default';
 		}
 
-		function formatPublicationVenue(venue, year) {
+		function formatPublicationVenue(venue, year, type) {
+			if (type === 'project') return 'Project';
 			let label = String(venue || 'Unknown Venue')
 				.replace(/\s*\(accepted\)/gi, '')
 				.replace(/^FAGEN@/, '')
@@ -1070,8 +1078,14 @@
 				const codeLink = isSafeUrl(paper.links && paper.links.code) ? paper.links.code : '';
 				const homepageLink = isSafeUrl(paper.links && paper.links.homepage) ? paper.links.homepage : '';
 				const pdfLink = isSafeUrl(paper.links && paper.links.pdf) ? paper.links.pdf : '';
-				const titleHref = paperLink || arxivLink || '#';
-				const formattedVenue = formatPublicationVenue(paper.venue, paper.year);
+				const hfLink = isSafeUrl(paper.links && paper.links.huggingface) ? paper.links.huggingface : '';
+				const hfDailyLink = isSafeUrl(paper.links && paper.links.hfdaily) ? paper.links.hfdaily : '';
+				const hfDailyDate = typeof paper.hfDailyDate === 'string' ? paper.hfDailyDate : '';
+				const titleHref = paperLink || arxivLink || '';
+				const titleHtml = titleHref
+					? '<a href="' + escapeHtml(titleHref) + '">' + escapeHtml(paper.title || 'Untitled') + '</a>'
+					: escapeHtml(paper.title || 'Untitled');
+				const formattedVenue = formatPublicationVenue(paper.venue, paper.year, paper.type);
 				const venueDetails = publicationVenueDetails(paper);
 				const isOral = /\bOral\b/.test(String(paper.venue || ''));
 				const venueDetailsHtml = venueDetails.map(function (detail) {
@@ -1089,13 +1103,14 @@
 				const keywordsHtml = keywordsList.map(function (keyword) {
 					return '<span class="keyword-tag">' + escapeHtml(keyword) + '</span>';
 				}).join('');
-				const searchHay = [paper.title, authorsList.join(' '), paper.venue, formattedVenue, venueDetails.join(' '), paper.year, roleLabel, paper.researchArea, keywordsList.join(' ')]
+				const searchHay = [paper.title, authorsList.join(' '), paper.venue, formattedVenue, venueDetails.join(' '), paper.year, roleLabel, paper.researchArea, keywordsList.join(' '), hfDailyLink ? 'HF Daily' : '']
 					.join(' ')
 					.toLowerCase();
+				const hfDailyLabel = 'HF Daily' + (hfDailyDate ? ' · ' + hfDailyDate : '');
 
 				return '<li class="publication-item' + (paper.highlighted ? ' highlighted-paper' : '') + '" data-paper-id="' + escapeHtml(paperId) + '" data-type="' + escapeHtml(paper.type || '') + '" data-contribution="' + contribution + '" data-year="' + escapeHtml(paper.year || '') + '" data-search="' + escapeHtml(searchHay) + '">' +
 					(paper.highlighted ? '<div class="highlight-badge"><i class="fas fa-star"></i> Featured</div>' : '') +
-					'<div class="publication-header"><h3 class="publication-title"><a href="' + escapeHtml(titleHref) + '">' + escapeHtml(paper.title || 'Untitled') + '</a></h3>' +
+					'<div class="publication-header"><h3 class="publication-title">' + titleHtml + '</h3>' +
 					'<div class="publication-authors">' + authorsHtml + '</div>' +
 					'<div class="publication-venue"><span class="news-badge pub-venue-badge ' + venueBadgeClass(paper.venue) + '">' + escapeHtml(formattedVenue) + '</span>' +
 					(venueDetailsHtml ? '<div class="publication-venue-details">' + venueDetailsHtml + '</div>' : '') +
@@ -1106,6 +1121,8 @@
 					(pdfLink ? '<a href="' + escapeHtml(pdfLink) + '" class="pub-link"><i class="fas fa-file-pdf"></i> PDF</a>' : '') +
 					(codeLink ? '<a href="' + escapeHtml(codeLink) + '" class="pub-link"><i class="fab fa-github"></i> Code</a>' : '') +
 					(homepageLink ? '<a href="' + escapeHtml(homepageLink) + '" class="pub-link"><i class="fas fa-home"></i> Project</a>' : '') +
+					(hfLink ? '<a href="' + escapeHtml(hfLink) + '" class="pub-link" title="Hugging Face dataset"><i class="fas fa-database"></i> Hugging Face</a>' : '') +
+					(hfDailyLink ? '<a href="' + escapeHtml(hfDailyLink) + '" class="pub-link" title="HF Daily Papers' + (hfDailyDate ? ' · ' + escapeHtml(hfDailyDate) : '') + '"><i class="fas fa-fire"></i> ' + escapeHtml(hfDailyLabel) + '</a>' : '') +
 					(paper.abstract && paperId ? '<button type="button" class="pub-link abstract-toggle" data-paper-id="' + escapeHtml(paperId) + '" aria-expanded="false"><i class="fas fa-file-alt"></i> Abstract</button>' : '') +
 					'</div>' +
 					(paper.abstract && paperId ? '<div class="publication-abstract" id="abstract-' + escapeHtml(paperId) + '" hidden><p>' + escapeHtml(paper.abstract) + '</p>' +
